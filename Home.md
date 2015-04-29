@@ -15,3 +15,7 @@ Development of [Neologism](http://neologism.deri.ie/) has been stopped and I wan
 - add id attribute for cool dereferenciation.
 - support conneg
 
+## Related something
+
+- [LinkData.org](http://linkdata.org/) has begun to support dereferenciation but URI is given in that website and not appropriate tool for publishing ontology. It's rather for data.
+- [MetaBridge](https://www.metabridge.jp/infolib/metabridge/menu/) helps us to share vocabulary. Not for dereferenciation.
